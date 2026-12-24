@@ -1,3 +1,4 @@
 model,weekly_ic,ic_t_stat,daily_ic,pct_ic_positive,d10_d1_spread_ann,gross_ls_ann,avg_weekly_turnover,net_ls_ann,net_sharpe,max_drawdown
 momentum,0.0018,0.1532,0.0106,0.5044,-0.0491,-0.0491,0.5657,-0.081,-0.3309,-0.7249
 gbm,0.0029,0.2888,-0.0035,0.5111,0.0499,0.0499,1.4845,-0.0298,-0.1465,-0.5507
+transformer,0.0,0.0009,-0.0038,0.5111,0.0532,0.0532,0.3327,0.0334,0.1519,-0.4708

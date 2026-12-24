@@ -1,0 +1,4 @@
+,corr_with_volatility,beta_to_market
+momentum,-0.2,-0.48
+gbm,0.83,0.61
+transformer,0.89,0.6
