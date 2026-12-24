@@ -1,4 +1,4 @@
-,corr_with_volatility,beta_to_market
-momentum,-0.2,-0.48
-gbm,0.83,0.61
-transformer,0.89,0.6
+,corr_with_volatility,beta_to_market,net_nov2020_feb2021,net_other_weeks
+momentum,-0.2,-0.48,-0.54,-0.16
+gbm,0.83,0.61,0.46,-0.72
+transformer,0.89,0.6,0.52,-0.22
